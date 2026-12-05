@@ -24,9 +24,10 @@ jobs:
           gradle-version: 8.7
 
       - name: Build debug APK
+        working-directory: WardDaily/WardDaily
         run: gradle assembleDebug --stacktrace
 
       - uses: actions/upload-artifact@v4
         with:
           name: ward-daily-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: WardDaily/WardDaily/app/build/outputs/apk/debug/app-debug.apk
